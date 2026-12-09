@@ -1,0 +1,19 @@
+id,topic,lang,title,url
+cin-first,cin,fr,Obtention de la CIN (première fois),https://idaraty.tn/fr/procedures/obtention-de-la-carte-didentite-nationale-la-premiere-fois
+cin-first-ar,cin,ar,إسناد بطاقة التعريف الوطنية (لأول مرة),https://idaraty.tn/procedures/obtention-de-la-carte-didentite-nationale-la-premiere-fois
+cin-renewal,cin,fr,Renouvellement de la CIN,https://idaraty.tn/fr/procedures/obtention-de-la-carte-didentite-nationale-renouvellement
+cin-renewal-ar,cin,ar,تجديد بطاقة التعريف الوطنية,https://idaraty.tn/procedures/obtention-de-la-carte-didentite-nationale-renouvellement
+cin-update,cin,fr,CIN (modification de données),https://idaraty.tn/fr/procedures/obtention-de-la-carte-didentite-nationale-modification-de-donnees
+passport-first-tn,passport,fr,Obtention d'un passeport (première fois - résidents en Tunisie),https://idaraty.tn/fr/procedures/obtention-dun-passport-pour-les-tunisiens-residents-sur-le-territoire-tunisien-la-premiere-fois
+passport-first-tn-ar,passport,ar,إسناد جواز سفر للتونسيين المقيمين بتونس,https://idaraty.tn/procedures/obtention-dun-passport-pour-les-tunisiens-residents-sur-le-territoire-tunisien-la-premiere-fois
+passport-duplicate-tn,passport,fr,Duplicata du passeport (résidents en Tunisie),https://idaraty.tn/fr/procedures/obtention-dun-duplicata-du-passport-tunisiens-residents-sur-le-territoire-tunisien
+passport-renewal-abroad,passport,fr,Renouvellement du passeport (résidents à l'étranger),https://idaraty.tn/fr/procedures/obtention-dun-passport-pour-les-tunisiens-residents-a-l-etranger-renouvellement-
+passport-renewal-abroad-ar,passport,ar,إسناد جواز سفر للتونسيين المقيمين بالخارج (تجديد),https://idaraty.tn/procedures/obtention-dun-passport-pour-les-tunisiens-residents-a-l-etranger-renouvellement-
+birth-extract,civil-status,fr,Extrait d'un acte de naissance,https://idaraty.tn/fr/procedures/extrait-de-naissance
+birth-extract-ar,civil-status,ar,استخراج مضمون ولادة,https://idaraty.tn/procedures/extrait-de-naissance
+birth-extract-online,civil-status,fr,e-Houwiya - Extrait de naissance en ligne,https://idaraty.tn/fr/procedures/e-houwiya-extrait-naissance
+cnss-domestic-employer,cnss,fr,Affiliation des employeurs d'employés de maison - CNSS,https://idaraty.tn/fr/procedures/affiliation-des-personnes-occupant-des-employes-de-maison-cnss
+cnss-online-declaration,cnss,fr,Télédéclaration des salaires et télépaiement - CNSS,https://idaraty.tn/fr/procedures/adhesion-au-service-de-teledeclaration-de-salaires-et-telepaiement-de-cotisations-cnss
+company-overview,company,fr,Créer mon entreprise en Tunisie,https://idaraty.tn/fr/procedures/creer-mon-entreprise-en-tunisie
+company-name-reservation,company,fr,Réservation de la raison sociale - RNE,https://idaraty.tn/fr/procedures/reservation-de-la-raison-sociale-rne
+company-suarl,company,fr,Création d'une SUARL - RNE,https://idaraty.tn/fr/procedures/creation-societe-unipersonnelle-a-responsabilite-limitee-suarl-rne

@@ -2,3 +2,5 @@ sentence-transformers
 numpy
 python-dotenv
 openai
+requests
+trafilatura
