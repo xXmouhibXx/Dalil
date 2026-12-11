@@ -2,3 +2,4 @@
 chroma_db/
 data/raw/
 .venv/
+data/chroma/

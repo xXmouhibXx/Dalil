@@ -4,3 +4,5 @@ python-dotenv
 openai
 requests
 trafilatura
+chromadb
+sentence-transformers
