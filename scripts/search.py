@@ -9,17 +9,26 @@ DB_DIR = ROOT / "data" / "chroma"
 MODEL_NAME = "intfloat/multilingual-e5-small"
 
 
-def search(question, k=3):
+def retrieve(question, k=3):
+    """Return the k closest chunks as a list of dicts."""
     model = SentenceTransformer(MODEL_NAME)
     q_vec = model.encode(["query: " + question], normalize_embeddings=True)
 
     collection = chromadb.PersistentClient(path=str(DB_DIR)).get_collection("dalil")
     results = collection.query(query_embeddings=q_vec.tolist(), n_results=k)
 
-    for doc, meta, dist in zip(
-        results["documents"][0], results["metadatas"][0], results["distances"][0]
-    ):
-        print(f"\n[{dist:.3f}] {meta['title']}\n{meta['url']}\n{doc[:200]}...")
+    return [
+        {"text": doc, "title": meta["title"], "url": meta["url"], "distance": dist}
+        for doc, meta, dist in zip(
+            results["documents"][0], results["metadatas"][0], results["distances"][0]
+        )
+    ]
+
+
+def search(question, k=3):
+    """Print the results (for testing in the terminal)."""
+    for c in retrieve(question, k):
+        print(f"\n[{c['distance']:.3f}] {c['title']}\n{c['url']}\n{c['text'][:200]}...")
 
 
 if __name__ == "__main__":
